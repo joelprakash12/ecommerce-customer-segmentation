@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Customer Segmentation & Revenue Analysis
 
 ## 🏢 Company Context
@@ -20,3 +21,6 @@ Analyze customer behavior, segment users, and generate insights.
 
 ## ⚠️ Note
 This is a simulated project using generated data for learning purposes.
+=======
+# ecommerce-customer-segmentation
+>>>>>>> bd03ee53228f431f38d8800f09e54267b37a181c
