@@ -1,0 +1,35 @@
+order_id,customer_name,customer_address,region,category,amount
+4194,Augustin Gilles,"6, chemin Wagner
+62911 Sainte Patricia",Nouvelle-Aquitaine,Grocery,1929
+7488,Sylvie-Caroline Gonzalez,"77, boulevard Boulanger
+25492 Arnaudboeuf",Auvergne-Rhône-Alpes,Clothing,1665
+8571,Xavier Delannoy,"20, boulevard de Maury
+38690 Mace",Provence-Alpes-Côte d'Azur,Grocery,944
+1868,Xavier Mary,"362, boulevard de Jean
+97613 Gilbert",Provence-Alpes-Côte d'Azur,Elecronics,766
+2563,Lucas Guillot Le Duval,"4, rue Lenoir
+44577 Saint Madeleine-sur-Mer",Nouvelle-Aquitaine,Clothing,1413
+6117,Hélène Guérin du Lecomte,"87, rue Nathalie Berger
+82181 Gonzalez",Île-de-France,Grocery,592
+6226,Diane de la Barthelemy,"59, avenue Lacombe
+26308 Sainte JacquesBourg",Île-de-France,Grocery,1902
+1935,Élise de la Boucher,"53, avenue Adrienne Aubert
+93683 Morel",Nouvelle-Aquitaine,Clothing,364
+6230,Frédéric Henry,"28, boulevard Zacharie Verdier
+97636 Lacroix",Île-de-France,Grocery,1779
+7692,Tristan Becker,"14, boulevard François Joly
+56490 Allarddan",Nouvelle-Aquitaine,Clothing,2159
+3107,Adèle Camus,"chemin de Lemaître
+14715 Sainte Sébastien",Auvergne-Rhône-Alpes,Grocery,479
+4484,Claire Marie,"35, avenue de Philippe
+07342 CoulonVille",Île-de-France,Clothing,139
+7041,Monique Marion,"2, chemin Philippine Jacquot
+02995 Auger",Île-de-France,Elecronics,2370
+3431,Brigitte-Éléonore Garnier,"752, rue Théophile Gilles
+39722 Lemonnierdan",Île-de-France,Grocery,1159
+1305,Monique Denis,"42, boulevard de Petitjean
+53944 Lemoine",Nouvelle-Aquitaine,Grocery,213
+6903,Aimée Labbé-Dumont,"58, avenue de Roger
+49231 Rémy",Île-de-France,Grocery,554
+8690,Roland Boyer,"225, rue Bodin
+57140 Parent-sur-Launay",Provence-Alpes-Côte d'Azur,Grocery,1227
